@@ -3,7 +3,7 @@ import { FREE_SHIPPING_THRESHOLD } from "@/lib/constants";
 import { formatPrice } from "@/lib/format";
 import { categories } from "@/data/categories";
 
-export const utilityBarMessage = `Complimentary shipping on orders ${formatPrice(FREE_SHIPPING_THRESHOLD)} and above · Somers, Connecticut`;
+export const utilityBarMessage = `Complimentary shipping on orders ${formatPrice(FREE_SHIPPING_THRESHOLD)} and above`;
 
 export const heroSlides: HeroSlide[] = [
   {
@@ -149,7 +149,7 @@ export const promotionalBanner: PromoBanner = {
 export const aboutSection = {
   title: "A shop for considered living.",
   description:
-    "STOCK ACA LLC gathers useful things for modern households — objects with a practical kind of quality, meant to be lived with rather than displayed. From Somers, Connecticut.",
+    "STOCK ACA LLC gathers useful things for modern households — objects with a practical kind of quality, meant to be lived with rather than displayed.",
   checklist: [
     "A considered catalog, not a marketplace of everything",
     "Pieces chosen for everyday utility",
