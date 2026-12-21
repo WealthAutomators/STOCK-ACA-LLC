@@ -6,7 +6,7 @@ export const testimonials: Testimonial[] = [
     name: "Marcus T.",
     rating: 5,
     text: "Five stars for the Washed Cotton Bedding Set. Great build quality, and features like the machine washable work exactly as promised.",
-    location: "Virginia Beach, VA",
+    location: "Richmond, VA",
   },
   {
     id: "2",
@@ -69,6 +69,6 @@ export const testimonials: Testimonial[] = [
     name: "Lisa D.",
     rating: 5,
     text: "I've had the Eau de Parfum for about a month and use it in my morning routine. Highlights for me: glass bottle and woods + citrus. Exactly as described.",
-    location: "Virginia Beach, VA",
+    location: "Alexandria, VA",
   },
 ];
